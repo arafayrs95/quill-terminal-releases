@@ -9,7 +9,9 @@ keys, private file paths, or customer information.
 
 ## Private support
 
-Email **support@quillterminal.app** for:
+Email **support@quillterminal.app** for the following. Support replies within
+3 business days, usually sooner.
+
 
 - sign-in, trial, license, device, billing, cancellation, or refund questions;
 - feedback containing private logs or screenshots;
