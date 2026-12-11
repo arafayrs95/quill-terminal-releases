@@ -4,6 +4,27 @@ The latest customer-facing release notes are published with each immutable
 [GitHub release](https://github.com/arafayrs95/quill-terminal-releases/releases) and on
 the [Quill Terminal download page](https://quillterminal.app/download).
 
+## 1.0.3 — 2026-12-11
+
+- Ctrl+G with Claude Code and Codex CLI is covered in Help and
+  `quill --help`: set `VISUAL`/`EDITOR` to `quill`, press Ctrl+G, save with
+  Ctrl+S, then Ctrl+Q and Enter.
+- Windows: with Quill open, the PowerShell installer stops before downloading
+  with a plain message instead of an error.
+- Updating with the install script says your sign-in and settings are kept.
+- The `.deb` update command now matches the package file name.
+- Dependency security update (`serde_json` 1.0.157).
+
+## 1.0.2 — 2026-12-06
+
+- Start the 14-day free trial from Quill's first screen: press T and type your
+  email. No website sign-in or card first.
+- Quill warns at startup when another copy of `quill` is installed and shows
+  which one runs and how to remove the other. The shell installer stops rather
+  than add a second copy next to a `.pkg`, `.deb` or `.rpm` installation.
+- The account panel shows a one-time licence as "Lifetime licence".
+- Help & Feedback and the crash notice link this repository.
+
 ## 1.0.1 — 2026-12-03
 
 - Windows: updating a Setup installation with `install.ps1` also renames its

@@ -22,8 +22,11 @@ keep prompt files, templates, and history on your machine.
   find, undo/redo, layouts, themes, and keyboard-first navigation.
 - Pipe input into a new or already-running Quill instance.
 - macOS Intel/Apple Silicon, Windows x64/ARM64, and Linux x64/ARM64 builds.
-- A 14-day full-product free trial with no card, then USD 7.99 a month or
-  USD 49.99 a year (Paddle is the merchant of record and adds any sales tax).
+- Press Ctrl+G in Claude Code or Codex CLI to write that prompt in Quill, then
+  save and return it to the CLI.
+- A 14-day full-product free trial with no card, then USD 7.99 a month,
+  USD 49.99 a year, or a USD 79.99 one-time licence, on up to 3 of your own
+  devices (Paddle is the merchant of record and adds any sales tax).
 
 Quill does not rewrite a prompt before sending it. It gives you an editing
 surface to structure, inspect, and revise the same brief yourself.
@@ -44,9 +47,15 @@ irm https://quillterminal.app/install.ps1 | iex
 ```
 
 Native installers (`.pkg`, Setup `.exe`, `.deb`, `.rpm`) are on the signed-in
-download page: <https://quillterminal.app/download>. Then run `quill`, sign in
-with your browser and click **Approve this device**. Setup guide:
-<https://quillterminal.app/docs>.
+download page: <https://quillterminal.app/download>. Then run `quill`. New here?
+Press `T` on the first screen to start the free trial with your email.
+Already bought? Press `Enter`, sign in with your browser and click
+**Approve this device**. Setup guide: <https://quillterminal.app/docs>.
+
+To update, use the same method again: rerun the installer command, run
+`brew upgrade arafayrs95/tap/quill`, or install the new native package. Keep one
+copy of `quill`; Quill 1.0.2 and later warn at startup if another copy is
+installed.
 
 ## Verify
 
@@ -58,16 +67,30 @@ steps and checksum verification.
 
 ## Demo
 
-- The animation above shows Compose and live Preview in Quill 1.0.1.
+- The animation above shows Compose and live Preview in Quill 1.0.1; the Ctrl+G
+  animations below show the real Claude Code and Codex CLI.
 - [Compose and Preview loop (MP4)](https://quillterminal.app/media/quill-compose-preview-loop.mp4)
 - More screenshots and the full guide: <https://quillterminal.app/docs>
 
-## Use it as Claude Code's external editor
+## Press Ctrl+G in Claude Code or Codex
 
-Claude Code opens `$VISUAL` (then `$EDITOR`) when you press Ctrl+G. Point it at
-`quill` to write the prompt with live preview, then save with Ctrl+S and
-return with Ctrl+Q. Platform examples are in the
-[docs](https://quillterminal.app/docs).
+Claude Code and Codex CLI open `$VISUAL` (then `$EDITOR`) when you press
+Ctrl+G. Point both at `quill`:
+
+```sh
+export VISUAL=quill
+export EDITOR=quill
+```
+
+Write the prompt with live preview, save with Ctrl+S, then press Ctrl+Q and
+Enter. The text goes back into the CLI's input for you to review and send.
+To use Quill only for one CLI, add `alias claude='VISUAL=quill claude'` (or the
+same for `codex`) to your shell profile instead. Windows and other examples are
+in the [docs](https://quillterminal.app/docs#external-editor).
+
+![Claude Code: Ctrl+G opens the prompt in Quill Terminal](media/quill-claude-ctrl-g.gif)
+
+![Codex CLI: Ctrl+G opens the prompt in Quill Terminal](media/quill-codex-ctrl-g.gif)
 
 ## Support and issues
 
